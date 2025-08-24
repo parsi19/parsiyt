@@ -1,0 +1,27 @@
+ p{
+        margin-top: 0;
+        margin-bottom: 0;
+         text-align: center;
+          font-family: Mozilla headline;
+    }
+    .for{
+        font-family: Mozilla headline;
+        color: black;
+        font-size: 28px;
+        font-style: bold;
+        font-weight: 700;
+         margin-bottom: 14px;
+       
+    }
+    .see{
+        font-style: arial;
+        color:black;
+        font-size: 17px;
+        margin-bottom: 14px;
+    }
+    .learn{
+         text-align: center;
+         color:rgb(48, 48, 189);
+         text-decoration: underline;
+    }
+    

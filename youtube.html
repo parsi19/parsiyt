@@ -1,0 +1,360 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <style>
+    .thumbnail{
+      margin-bottom: 5px;
+    }
+    .thumb{
+      width:100%;
+    }
+    .logo{
+      display:inline-block;
+      vertical-align: top;
+      margin-right:11px;
+
+    }
+    .info{
+      display:inline-block;
+    }
+    .video-title{
+      margin-top: 0px;
+      font-family: roboto;
+      font-weight: 500;
+      width:200px ;
+      margin-bottom: 10px;
+    }
+    .name{
+       font-family: roboto;
+       color:rgb(96,96,96);
+       font-size: 12px;
+       margin-bottom: 0px;
+      
+    }
+    .views{
+      font-family: roboto;
+       color:rgb(96,96,96);
+       font-size: 12px;
+       margin-top: 3px;
+      
+    }
+    .logo-style{
+      width:40px;
+      border-radius: 25px;
+    }
+   
+    .video-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap:30px;
+      row-gap:14px;
+    }
+    .panel{
+      display:flex;
+      flex-direction: row;
+      justify-content: space-between;
+      height: 70px;
+      margin-bottom: 20px;
+      position: fixed;
+      top:0;
+      left:0;
+      right:0;
+      height: 72px;
+      background-color: white;
+    }
+    .bar{
+      height: 40px;
+      width:30px;
+      margin-left:20px;
+    }
+   
+    .input{
+      display: flex;
+     flex:1;
+     align-items:center;
+    }
+    .left{
+      margin-right: 30px;
+      width:200px;
+      display:flex;
+      align-items: center;
+    }
+    .yt{
+       height:40px;
+      width:100px;
+      margin-left: 30px;;
+    }
+    .searchb{
+      height:45px;
+      width:0;
+      flex:1;
+      max-width: 500px;
+      margin-left: 50px;
+      flex-shrink: 1;
+    }
+    .searchb::placeholder{
+      font-size: 20px;
+    }
+    .s3{
+      height: 28px;
+      width:38px;
+     
+    }
+   
+    .mic{
+       height: 25px;
+      width:35px;
+     
+    }
+    .bs3{
+ height: 51px;
+  margin-left: -2px;
+  width:65px;
+    }
+    .bmic{
+ height: 45px;
+ margin-left: 15px;
+ width:45px;
+ border-radius:25px;
+ border:none;
+    }
+    .up{
+      width:22px;
+      height:40px;
+    }
+    .apps{
+      height: 22px;
+      width:40px;
+    }
+    .noti{
+      height: 22px;
+      width:40px;
+    }
+    .mychannel{
+      height: 27px;
+      width:30px;
+    }
+    .right{
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width:200px;
+      margin-left: 40px;
+      flex-shrink:0;
+    }
+    .body{
+      padding-top: 72px;
+      padding-left: 70px;
+    }
+    .sidebar{
+      position: fixed;
+      top:72px;
+      bottom:0;
+      left:0;
+      width:70px;
+      background-color: white;
+    }
+  </style>
+    </head>
+    <body class="body">
+      <div class="panel">
+        <div class="left">
+          <img class="bar"   src="search/hamburger-menu.svg">
+          <img class="yt" src="search/youtube-logo.svg">
+        </div>
+        <div class="input">
+          
+          <input class="searchb"  type="searchbox" placeholder="search">
+          <button class="bs3"> <img class="s3"  src="search/search.svg"> </button>
+          <button class="bmic"> <img class="mic" src="search/voice-search-icon.svg"> </button>
+        </div>
+        <div class="right">
+          <img class="up" src="search/upload.svg">
+          <img class="apps"  src="search/youtube-apps.svg">
+          <img class="noti"  src="search/notifications.svg">
+          <img class="mychannel" src="logo/my-channel.jpeg">
+        </div>
+      </div>
+      <div class="sidebar">
+        sidebar
+      </div>
+      <div class="video-grid">
+ <div>
+        <div class="thumbnail">
+<img class="thumb" src="thumbnail/thumbnail-1.webp" >
+        </div>
+       <div>
+        <div class="logo">
+          <img class="logo-style"  src="logo/channel-1.jpeg">
+        </div>
+        <div class="info">
+          <div>
+ <p class="video-title">
+            
+Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          </div>
+         <div class="name2">
+<p class="name">
+            Marques Browniee
+          </p>
+         </div>
+          <div>
+   <p class="views">3.4M views · 6 months ago</p>
+          </div>
+       
+        </div>
+       </div>
+        
+      </div>
+      <div>
+        <div class="thumbnail">
+<img class="thumb" src="thumbnail/thumbnail-1.webp" >
+        </div>
+       <div>
+        <div class="logo">
+          <img class="logo-style"  src="logo/channel-1.jpeg">
+        </div>
+        <div class="info">
+          <div>
+ <p class="video-title">
+            
+Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          </div>
+         <div class="name2">
+<p class="name">
+            Marques Browniee
+          </p>
+         </div>
+          <div>
+   <p class="views">3.4M views · 6 months ago</p>
+          </div>
+       
+        </div>
+       </div>
+        
+      </div>
+      <div>
+        <div class="thumbnail">
+<img class="thumb" src="thumbnail/thumbnail-1.webp" >
+        </div>
+       <div>
+        <div class="logo">
+          <img class="logo-style"  src="logo/channel-1.jpeg">
+        </div>
+        <div class="info">
+          <div>
+ <p class="video-title">
+            
+Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          </div>
+         <div class="name2">
+<p class="name">
+            Marques Browniee
+          </p>
+         </div>
+          <div>
+   <p class="views">3.4M views · 6 months ago</p>
+          </div>
+       
+        </div>
+       </div>
+        
+      </div>
+      <div>
+        <div class="thumbnail">
+<img class="thumb" src="thumbnail/thumbnail-1.webp" >
+        </div>
+       <div>
+        <div class="logo">
+          <img class="logo-style"  src="logo/channel-1.jpeg">
+        </div>
+        <div class="info">
+          <div>
+ <p class="video-title">
+            
+Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          </div>
+         <div class="name2">
+<p class="name">
+            Marques Browniee
+          </p>
+         </div>
+          <div>
+   <p class="views">3.4M views · 6 months ago</p>
+          </div>
+       
+        </div>
+       </div>
+        
+      </div>
+      <div>
+        <div class="thumbnail">
+<img class="thumb" src="thumbnail/thumbnail-1.webp" >
+        </div>
+       <div>
+        <div class="logo">
+          <img class="logo-style"  src="logo/channel-1.jpeg">
+        </div>
+        <div class="info">
+          <div>
+ <p class="video-title">
+            
+Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          </div>
+         <div class="name2">
+<p class="name">
+            Marques Browniee
+          </p>
+         </div>
+          <div>
+   <p class="views">3.4M views · 6 months ago</p>
+          </div>
+       
+        </div>
+       </div>
+        
+      </div>
+      <div>
+        <div class="thumbnail">
+<img class="thumb" src="thumbnail/thumbnail-1.webp" >
+        </div>
+       <div>
+        <div class="logo">
+          <img class="logo-style"  src="logo/channel-1.jpeg">
+        </div>
+        <div class="info">
+          <div>
+ <p class="video-title">
+            
+Talking Tech and AI with Google CEO Sundar Pichai!
+          </p>
+          </div>
+         <div class="name2">
+<p class="name">
+            Marques Browniee
+          </p>
+         </div>
+          <div>
+   <p class="views">3.4M views · 6 months ago</p>
+          </div>
+       
+        </div>
+       </div>
+        
+      </div>
+      </div>
+     
+    </body>
+    
+</html>
